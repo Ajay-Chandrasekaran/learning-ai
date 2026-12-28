@@ -94,7 +94,11 @@ Qwen3-0.6B has 28 layers, 8 KV heads, a head dimension of 128, and 2 bytes per v
 
 - My estimate per token:
 - My estimate of tokens that fit:
-- `GPU KV cache size` from the vLLM log:
+- From the vLLM log ([first-run.log](first-run.log)):
+  ```
+  GPU KV cache size: 113,664 tokens, Maximum concurrency for 8,192 tokens per request: 13.88x
+  Extended KV cache to 1776 blocks (12.14 GiB).
+  ```
 - Why is most of the GPU memory in use for a 1.5 GB model?
 
 ## To do
